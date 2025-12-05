@@ -1,0 +1,378 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+    />
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- Font Awesome Icons -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    />
+    <!-- AOS labairy -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet" />
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <title>Navbar with Icons</title>
+
+    <!-- Hover + custom style -->
+    <style>
+      .nav-link {
+        font-size: 16px;
+        font-weight: 600;
+        color: white !important;
+        transition: 0.3s;
+      }
+      .nav-link:hover {
+        color: rgb(186, 29, 29) !important;
+        text-decoration: underline;
+      }
+      .nav-link.active {
+        color: rgb(186, 29, 29) !important;
+      }
+      .form-control {
+        height: 38px; /* slim input box */
+        font-size: 15px;
+      }
+      .btn-search {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        height: 38px;
+        font-size: 15px;
+        font-weight: 600;
+        background-color: rgb(186, 29, 29);
+        color: white;
+      }
+      .btn-search:hover {
+        background-color: rgb(255, 72, 72);
+        color: white;
+      }
+
+      .hero {
+        height: 100vh; /* full screen height */
+        background: url("../public/background.jpg") no-repeat center center;
+        background-size: cover;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        color: white;
+        text-align: center;
+        position: relative;
+      }
+
+      /* Optional: dark overlay */
+      .hero::before {
+        content: "";
+        position: absolute;
+        top: 0;
+        left: 0;
+        right: 0;
+        bottom: 0;
+        background: rgba(0, 0, 0, 0.5);
+      }
+      .hero-content {
+        position: relative;
+        z-index: 1;
+      }
+    </style>
+  </head>
+  <body>
+    <nav
+      class="navbar navbar-expand-lg"
+      style="background-color: rgb(27, 27, 27)"
+    >
+      <div class="container-fluid">
+        <!-- Logo -->
+        <a
+          class="navbar-brand d-flex align-items-center"
+          href="#"
+          style="
+            background-image: url('../public/logo.jpg');
+            background-size: cover;
+            background-position: center;
+            padding: 6px 16px;
+            border-radius: 8px;
+            font-weight: bold;
+            color: white;
+          "
+        >
+          <i class="fa-solid fa-gem me-2"></i> Rubi
+        </a>
+
+        <!-- Toggler -->
+        <button
+          class="navbar-toggler"
+          type="button"
+          style="color: rgb(186, 29, 29)"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarSupportedContent"
+          aria-controls="navbarSupportedContent"
+          aria-expanded="false"
+          aria-label="Toggle navigation"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <!-- Nav Items + Search -->
+        <div class="collapse navbar-collapse" id="navbarSupportedContent">
+          <!-- nav items center -->
+          <ul class="navbar-nav mx-auto mb-2 mb-lg-0">
+            <li class="nav-item">
+              <a
+                class="nav-link active d-flex align-items-center"
+                href="Home.html"
+              >
+                <i class="fa-solid fa-house me-1"></i> Home
+              </a>
+            </li>
+
+            <li class="nav-item">
+              <a class="nav-link d-flex align-items-center" href="About.html">
+                <i class="fa-solid fa-user me-1"></i> About
+              </a>
+            </li>
+
+            <li class="nav-item">
+              <a class="nav-link d-flex align-items-center" href="Shop.html">
+                <i class="fa-solid fa-shop me-1"></i> Shop
+              </a>
+            </li>
+
+            <li class="nav-item">
+              <a class="nav-link d-flex align-items-center" href="Product.html">
+                <i class="fa-solid fa-box-open me-1"></i> Product Detail
+              </a>
+            </li>
+
+            <li class="nav-item">
+              <a
+                class="nav-link d-flex align-items-center"
+                href="Contact Us.html"
+              >
+                <i class="fa-solid fa-envelope me-1"></i> Contact
+              </a>
+            </li>
+          </ul>
+
+          <!-- search form right -->
+          <form class="d-flex ms-auto" role="search">
+            <input
+              class="form-control me-2"
+              type="search"
+              placeholder="Search"
+              aria-label="Search"
+            />
+            <button class="btn btn-search" type="submit">
+              <i class="fa-solid fa-magnifying-glass me-1"></i> Search
+            </button>
+          </form>
+        </div>
+      </div>
+    </nav>
+
+    <section class="hero">
+      <div class="hero-content">
+        <h1 class="display-3 fw-bold" data-aos="fade-down">
+          Welcome to My Website
+        </h1>
+        <p class="lead" data-aos="fade-down">
+          This is a simple hero section with Bootstrap
+        </p>
+        <a href="#" class="btn btn-outline-light btn-lg" data-aos="fade-down"
+          >Get Started</a
+        >
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer
+      class="text-center text-lg-start bg-body-tertiary text-muted"
+      style="
+        background: linear-gradient(to bottom, #ca3131, #000000);
+        color: white;
+      "
+    >
+      <!-- Section: Social media -->
+      <section
+        class="d-flex justify-content-center justify-content-lg-between p-4 border-bottom"
+        style="
+          background: linear-gradient(to bottom, #ca3131, #000000);
+          color: white;
+        "
+      >
+        <!-- Left -->
+        <div class="me-5 d-none d-lg-block" style="font-size: 20px">
+          <span data-aos="fade-down"
+            >Get connected with us on social networks:</span
+          >
+        </div>
+        <!-- Left -->
+
+        <!-- Right -->
+        <section class="mb-4">
+          <!-- Facebook -->
+          <a
+            data-mdb-ripple-init
+            data-aos="fade-down"
+            class="btn text-white btn-floating m-1"
+            style="background-color: #3b5998"
+            href="#!"
+            role="button"
+            ><i class="fab fa-facebook-f"></i
+          ></a>
+
+          <!-- Twitter -->
+          <a
+            data-mdb-ripple-init
+            data-aos="fade-down"
+            class="btn text-white btn-floating m-1"
+            style="background-color: #55acee"
+            href="#!"
+            role="button"
+            ><i class="fab fa-twitter"></i
+          ></a>
+
+          <!-- Google -->
+          <a
+            data-mdb-ripple-init
+            data-aos="fade-down"
+            class="btn text-white btn-floating m-1"
+            style="background-color: #dd4b39"
+            href="#!"
+            role="button"
+            ><i class="fab fa-google"></i
+          ></a>
+
+          <!-- Instagram -->
+          <a
+            data-mdb-ripple-init
+            data-aos="fade-down"
+            class="btn text-white btn-floating m-1"
+            style="background-color: #ac2bac"
+            href="#!"
+            role="button"
+            ><i class="fab fa-instagram"></i
+          ></a>
+
+          <!-- Linkedin -->
+          <a
+            data-mdb-ripple-init
+            data-aos="fade-down"
+            class="btn text-white btn-floating m-1"
+            style="background-color: #0082ca"
+            href="#!"
+            role="button"
+            ><i class="fab fa-linkedin-in"></i
+          ></a>
+          <!-- Github -->
+          <a
+            data-mdb-ripple-init
+            data-aos="fade-down"
+            class="btn text-white btn-floating m-1"
+            style="background-color: #0f0f0f"
+            href="#!"
+            role="button"
+            ><i class="fab fa-github"></i
+          ></a>
+        </section>
+        <!-- Right -->
+      </section>
+      <!-- Section: Social media -->
+      <!-- Section: Links  -->
+      <section
+        class="links"
+        style="
+          background: linear-gradient(to bottom, #ca3131, #000000);
+          color: white;
+        "
+      >
+        <div class="container text-center text-md-start mt-5">
+          <!-- Grid row -->
+          <div class="row mt-3">
+            <!-- Grid column -->
+            <div class="col-md-3 col-lg-4 col-xl-3 mx-auto mb-4">
+              <!-- Content -->
+              <h6 class="text-uppercase fw-bold mb-4">
+                <i data-aos="fade-down" class="fas fa-gem me-3"></i>Company name
+              </h6>
+              <p data-aos="fade-down">
+                Here you can use rows and columns to organize your footer
+                content. Lorem ipsum dolor sit amet, consectetur adipisicing
+                elit.
+              </p>
+            </div>
+            <!-- Grid column -->
+
+            <!-- Grid column -->
+            <div class="col-md-2 col-lg-2 col-xl-2 mx-auto mb-4">
+              <!-- Links -->
+              <h6 class="text-uppercase fw-bold mb-4">Products</h6>
+              <p>
+                <a href="#!" class="text-reset">Angular</a>
+              </p>
+              <p>
+                <a href="#!" class="text-reset">React</a>
+              </p>
+              <p>
+                <a href="#!" class="text-reset">Vue</a>
+              </p>
+              <p>
+                <a href="#!" class="text-reset">Laravel</a>
+              </p>
+            </div>
+            <!-- Grid column -->
+
+            <!-- Grid column -->
+            <div class="col-md-3 col-lg-2 col-xl-2 mx-auto mb-4">
+              <!-- Links -->
+              <h6 class="text-uppercase fw-bold mb-4">Useful links</h6>
+              <p>
+                <a href="#!" class="text-reset">Pricing</a>
+              </p>
+              <p>
+                <a href="#!" class="text-reset">Settings</a>
+              </p>
+              <p>
+                <a href="#!" class="text-reset">Orders</a>
+              </p>
+              <p>
+                <a href="#!" class="text-reset">Help</a>
+              </p>
+            </div>
+            <!-- Grid column -->
+
+            <!-- Grid column -->
+            <div class="col-md-4 col-lg-3 col-xl-3 mx-auto mb-md-0 mb-4">
+              <!-- Links -->
+              <h6 class="text-uppercase fw-bold mb-4">Contact</h6>
+              <p><i class="fas fa-home me-3"></i> New York, NY 10012, US</p>
+              <p>
+                <i class="fas fa-envelope me-3"></i>
+                info@example.com
+              </p>
+              <p><i class="fas fa-phone me-3"></i> + 01 234 567 88</p>
+              <p><i class="fas fa-print me-3"></i> + 01 234 567 89</p>
+            </div>
+            <!-- Grid column -->
+          </div>
+          <!-- Grid row -->
+        </div>
+      </section>
+      <!-- Section: Links  -->
+
+ <!-- Copyright -->
+<div class="text-center p-4" style="background-color: rgb(16, 15, 15); color: white" >
+  &#169; 2025 Designed & Developed by <span style="font-size: 20px; color: rgb(186, 29, 29);">Alisha Zulfiqar Soomro</span> 
+</div>
+<!-- Copyright -->
+    </footer>
+    <!-- Footer -->
+    <script>
+      AOS.init();
+    </script>
+  </body>
+</html>
